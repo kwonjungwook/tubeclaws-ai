@@ -29,7 +29,7 @@ A video that TubeClaws has already analyzed in the same language uses 0 credits.
 
 **Gemini**: in the Gemini app, connect TubeClaws under Connected Apps.
 
-**Antigravity**: `agy plugin install <this repository's URL>`. **Gemini CLI** (API key or enterprise accounts): `gemini extensions install <this repository's URL>`, then `/mcp auth tubeclaws` to sign in.
+**Antigravity**: `agy plugin install <this repository's URL>`. **Gemini CLI** (API key or enterprise accounts): `gemini mcp add --transport http --scope user tubeclaws https://tubeclaws.com/mcp`, then `/mcp auth tubeclaws` to sign in.
 
 ## Try it
 

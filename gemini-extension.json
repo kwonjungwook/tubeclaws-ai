@@ -1,8 +1,0 @@
-{
-  "name": "tubeclaws",
-  "version": "1.0.0",
-  "description": "Research YouTube videos, channels and trends, and analyze a public YouTube video scene by scene.",
-  "mcpServers": {
-    "tubeclaws": { "type": "http", "url": "https://tubeclaws.com/mcp", "oauth": { "enabled": true } }
-  }
-}
