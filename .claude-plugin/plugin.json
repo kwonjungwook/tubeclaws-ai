@@ -1,0 +1,14 @@
+{
+  "name": "tubeclaws",
+  "displayName": "TubeClaws",
+  "version": "1.0.0",
+  "description": "Research YouTube videos, channels and trends, and analyze a public YouTube video scene by scene.",
+  "author": { "name": "TubeClaws", "email": "support@tubeclaws.com", "url": "https://tubeclaws.com" },
+  "homepage": "https://tubeclaws.com",
+  "privacyPolicyUrl": "https://tubeclaws.com/privacy.html",
+  "license": "MIT",
+  "keywords": ["youtube", "video-analysis", "shorts", "trends", "creators"],
+  "mcpServers": {
+    "tubeclaws": { "type": "http", "url": "https://tubeclaws.com/mcp" }
+  }
+}

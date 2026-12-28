@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "tubeclaws": {
+      "type": "streamable-http",
+      "url": "https://tubeclaws.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://tubeclaws.com/oauth/authorize",
+            "tokenUrl": "https://tubeclaws.com/oauth/token",
+            "registrationUrl": "https://tubeclaws.com/oauth/register",
+            "client": { "mode": "dcr" },
+            "baseScopes": ["tubeclaws.read", "tubeclaws.analyze"]
+          }
+        }
+      }
+    }
+  }
+}

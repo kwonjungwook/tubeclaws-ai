@@ -1,0 +1,19 @@
+{
+  "name": "tubeclaws",
+  "displayName": "TubeClaws",
+  "version": "1.0.0",
+  "description": "Research YouTube videos, channels and trends, and analyze a public YouTube video scene by scene.",
+  "author": {
+    "name": "TubeClaws",
+    "email": "support@tubeclaws.com",
+    "url": "https://tubeclaws.com"
+  },
+  "homepage": "https://tubeclaws.com",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Analyze this YouTube Short and tell me why it worked",
+    "Find small channels whose Shorts are surging today",
+    "Compare Shorts lengths by the share of videos over 1M views"
+  ]
+}
