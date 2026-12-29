@@ -43,6 +43,13 @@ The plugin contains one skill and the address of one remote server, `https://tub
 
 It cannot edit or upload videos, change your YouTube channel, or make payments.
 
+## Troubleshooting
+
+- **The analysis tools are missing.** Disconnect TubeClaws in your AI app and connect it again. The sign-in page then asks for permission to analyze videos.
+- **"Not enough TubeClaws credits".** Nothing was charged. Check your balance on [tubeclaws.com](https://tubeclaws.com).
+- **The video cannot be analyzed.** Only public YouTube videos of up to 30 minutes are supported. Private, deleted and longer videos are refused without a charge.
+- **The analysis is still running.** Ask again after about 30 seconds. The same analysis is not charged twice.
+
 ## Support
 
 support@tubeclaws.com
