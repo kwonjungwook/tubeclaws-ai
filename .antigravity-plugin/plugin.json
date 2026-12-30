@@ -10,7 +10,6 @@
   },
   "homepage": "https://tubeclaws.com",
   "license": "MIT",
-  "logo": "assets/icon.png",
   "suggestedPrompts": [
     "Analyze this YouTube Short and tell me why it worked",
     "Find small channels whose Shorts are surging today",
