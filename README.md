@@ -29,15 +29,15 @@ Research tools do not use credits. Video analysis uses the credits in your TubeC
 
 A video that TubeClaws has already analyzed in the same language uses 0 credits. A failed analysis is not charged, and repeating the same request is not charged twice.
 
-## Install
+## Where to find it
 
-**Claude Code**: install `tubeclaws` from the plugin directory. In Claude, add the connector address `https://tubeclaws.com/mcp`.
+**Claude**: TubeClaws is in the Claude plugin directory. Other Claude apps can add the connector address `https://tubeclaws.com/mcp`.
 
-**ChatGPT and Codex**: install TubeClaws from the plugin directory.
+**ChatGPT and Codex**: TubeClaws is in the plugin directory.
 
 **Gemini**: in the Gemini app, connect TubeClaws under Connected Apps.
 
-**Antigravity**: `agy plugin install <this repository's URL>`. **Gemini CLI** (API key or enterprise accounts): `gemini mcp add --transport http --scope user tubeclaws https://tubeclaws.com/mcp`, then `/mcp auth tubeclaws` to sign in.
+Any other AI app that supports remote connectors can use the same address. Setup help for each app is on [tubeclaws.com](https://tubeclaws.com).
 
 ## Try it
 
