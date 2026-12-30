@@ -29,16 +29,6 @@ Research tools do not use credits. Video analysis uses the credits in your TubeC
 
 A video that TubeClaws has already analyzed in the same language uses 0 credits. A failed analysis is not charged, and repeating the same request is not charged twice.
 
-## Where to find it
-
-**Claude**: TubeClaws is in the Claude plugin directory. Other Claude apps can add the connector address `https://tubeclaws.com/mcp`.
-
-**ChatGPT and Codex**: TubeClaws is in the plugin directory.
-
-**Gemini**: in the Gemini app, connect TubeClaws under Connected Apps.
-
-Any other AI app that supports remote connectors can use the same address. Setup help for each app is on [tubeclaws.com](https://tubeclaws.com).
-
 ## Try it
 
 - Analyze this YouTube Short and tell me why it worked.
@@ -47,13 +37,13 @@ Any other AI app that supports remote connectors can use the same address. Setup
 
 ## What it connects to
 
-The plugin contains one skill and the address of one remote server, `https://tubeclaws.com/mcp`. It runs no code on your computer and has no hooks. The server receives only the requests your AI app sends to it: search conditions, video links and the report language. For an analysis, the server sends the public video's link, title, channel name and length to the Google Gemini API, and Google's Gemini model writes the report. See the [privacy policy](https://tubeclaws.com/privacy.html) and [terms](https://tubeclaws.com/terms.html).
+The plugin contains one skill and the address of one remote server, `https://tubeclaws.com/mcp`. It runs no code on your computer. The server receives only the requests your AI app sends to it: search conditions, video links and the report language. For an analysis, the server sends the public video's link, title, channel name and length to the Google Gemini API, and Google's Gemini model writes the report. See the [privacy policy](https://tubeclaws.com/privacy.html) and [terms](https://tubeclaws.com/terms.html).
 
 It cannot edit or upload videos, change your YouTube channel, or make payments.
 
 ## Troubleshooting
 
-- **The analysis tools are missing.** Disconnect TubeClaws in your AI app and connect it again. The sign-in page then asks for permission to analyze videos.
+- **The analysis tools are missing.** Sign in to TubeClaws again and allow video analysis on the sign-in page.
 - **"Not enough TubeClaws credits".** Nothing was charged. Check your balance on [tubeclaws.com](https://tubeclaws.com).
 - **The video cannot be analyzed.** Only public YouTube videos of up to 30 minutes are supported. Private, deleted and longer videos are refused without a charge.
 - **The analysis is still running.** Ask again after about 30 seconds. The same analysis is not charged twice.
