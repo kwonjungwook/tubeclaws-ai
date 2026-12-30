@@ -1,16 +1,16 @@
 ---
 name: youtube-video-analysis
-description: Analyze a public YouTube video or Short with TubeClaws by watching its picture and sound. Use when the user shares a YouTube link or asks to break down, review or report on a YouTube video's scenes, hook, pacing, editing, sound, or why it performed, and when they ask to find or compare YouTube videos, channels, niches or trends.
+description: Analyze a public YouTube video or Short with TubeClaws by watching its picture and sound. The analysis report is written by Google's Gemini model through the Google Gemini API. Use when the user shares a YouTube link or asks to break down, review or report on a YouTube video's scenes, hook, pacing, editing, sound, or why it performed, and when they ask to find or compare YouTube videos, channels, niches or trends.
 ---
 
 # YouTube video analysis with TubeClaws
 
 Two kinds of tools:
 
-- **Research data, no credits:** `find_videos`, `find_channels`, `get_stats`, `inspect`, `get_external_trends`, `list_categories`, `get_my_collection`. Text and numbers TubeClaws already stores.
-- **Video analysis, uses the user's TubeClaws credits:** `quote_video_analysis` (free price check), then `analyze_video` (watches the video and spends the quoted credits).
+- **Research data, no credits:** `find_videos`, `find_channels`, `get_stats`, `inspect`, `get_external_trends`, `list_categories`, `get_my_collection`. Text and numbers TubeClaws already stores, collected through the official YouTube Data API v3.
+- **Video analysis, uses the user's TubeClaws credits:** `quote_video_analysis` (free price check), then `analyze_video` (Google's Gemini model watches the video and writes the report; spends the quoted credits).
 
-If numbers, transcripts or comments answer the question, use the research tools. Use video analysis when the answer depends on what is seen or heard.
+If numbers or comments answer the question, use the research tools. Use video analysis when the answer depends on what is seen or heard.
 
 ## Analyze a video
 

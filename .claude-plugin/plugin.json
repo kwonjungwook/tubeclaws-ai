@@ -2,7 +2,7 @@
   "name": "tubeclaws",
   "displayName": "TubeClaws",
   "version": "1.0.0",
-  "description": "Research YouTube videos, channels and trends, and analyze a public YouTube video scene by scene.",
+  "description": "Research YouTube videos, channels and trends with data from the official YouTube Data API, and get a scene-by-scene analysis of a public YouTube video written by Google Gemini.",
   "author": { "name": "TubeClaws", "email": "support@tubeclaws.com", "url": "https://tubeclaws.com" },
   "homepage": "https://tubeclaws.com",
   "privacyPolicyUrl": "https://tubeclaws.com/privacy.html",

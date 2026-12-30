@@ -2,9 +2,17 @@
 
 Research YouTube from your AI app, and analyze a public YouTube video scene by scene.
 
-- **Analyze a video.** Paste a YouTube link and get a report on scenes, hook, pacing, sound and payoff, with timestamps.
+- **Analyze a video.** Paste a YouTube link and get a report on scenes, hook, pacing, sound and payoff, with timestamps. The report is written by Google's Gemini model.
 - **Find videos and channels** by period, country, category, length, view count and channel size.
 - **Read statistics and trends**: category and length comparisons, trending search terms, and the videos you saved.
+
+## Where the data comes from
+
+- **YouTube data comes from the official API.** Video and channel titles, descriptions, statistics (views, likes, comment counts, subscribers) and comments are retrieved through the official [YouTube Data API v3](https://developers.google.com/youtube/v3). New uploads are found through YouTube's public channel feeds. The tools do not return transcripts or captions.
+- **Video analysis is written by another AI model: Google Gemini.** When you ask for an analysis, TubeClaws sends the public video's link to the Google Gemini API. Google's Gemini model, run by Google, watches the video and writes the report. Your AI app receives that finished report.
+- **Trends outside YouTube** are the trending lists published by Naver, Google, Zum and Nate.
+
+## Account
 
 You need a [TubeClaws](https://tubeclaws.com) account. The app opens a TubeClaws sign-in page the first time and asks what it may access.
 
@@ -39,7 +47,7 @@ A video that TubeClaws has already analyzed in the same language uses 0 credits.
 
 ## What it connects to
 
-The plugin contains one skill and the address of one remote server, `https://tubeclaws.com/mcp`. It runs no code on your computer and has no hooks. The server receives only the requests your AI app sends to it: search conditions, video links and the report language. For an analysis, the server sends the public video's link, title, channel name and length to the Google Gemini API. See the [privacy policy](https://tubeclaws.com/privacy.html) and [terms](https://tubeclaws.com/terms.html).
+The plugin contains one skill and the address of one remote server, `https://tubeclaws.com/mcp`. It runs no code on your computer and has no hooks. The server receives only the requests your AI app sends to it: search conditions, video links and the report language. For an analysis, the server sends the public video's link, title, channel name and length to the Google Gemini API, and Google's Gemini model writes the report. See the [privacy policy](https://tubeclaws.com/privacy.html) and [terms](https://tubeclaws.com/terms.html).
 
 It cannot edit or upload videos, change your YouTube channel, or make payments.
 
